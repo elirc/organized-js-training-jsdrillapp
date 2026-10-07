@@ -1,5 +1,11 @@
 # Reps — System Architecture Overview
 
+> **Snapshot note (2026-10-06).** `reps/` in this repository is a copy of the Reps app whose
+> maintained home is the elirc/jsdrill repository: when checked on 2026-10-06, every file under `reps/`
+> except `README.md` (still the create-next-app boilerplate) matched jsdrill byte for byte. The review notes added to these docs
+> on 2026-10-06 match the ones in jsdrill; make future documentation changes there first. Commands in
+> these docs run from the `reps/` folder.
+
 ## What Is This Application?
 
 **Reps** is a spaced repetition coding practice platform designed to build JavaScript fluency for software engineering interviews. Think of it as "Anki meets LeetCode" — instead of browsing a list of problems and picking what to practice, the system uses a scientifically-backed algorithm (FSRS) to decide what you should practice and when.
